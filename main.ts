@@ -19,6 +19,10 @@ if (ENTRY.trim() !== ENTRY) {
 }
 // A doubled space reads as a typo, not a joke.
 if (/  /.test(ENTRY)) throw new Error("entry has a doubled space");
+// The brief rewards a premise the field won't use: no alarm, traffic or dog.
+if (/alarm|traffic|my dog|dog ate/i.test(ENTRY)) {
+  throw new Error("entry leans on a stock late excuse (alarm/traffic/dog)");
+}
 if (!/late|walked|car/i.test(ENTRY)) {
   // The brief demands an excuse for being late to work: the line must show it.
   throw new Error("entry should read as a late-for-work excuse");
