@@ -12,6 +12,8 @@ The program validates the line against the 140-character limit and writes it to 
 
 Three self-written variants were compared pairwise against the judge brief (on-subject late-for-work excuse, sharp twist, fresh premise, tight wording, straight-faced believable). The bed-wellness-day variant ("My bed called in a wellness day on my behalf, and HR approved it before I woke up") lost on punch — its twist needs a second beat to land — and the front-door-hostage variant was convoluted; the car-unionized line won on freshness and a clean one-beat landing.
 
+A second pass added a guard to main.ts that rejects stock late excuses (alarm, traffic, dog) so the line keeps a fresh premise.
+
 ## Run it
 
 ```sh
